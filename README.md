@@ -133,11 +133,3 @@ flowchart LR
 </p>
 
 ---
-
-### 📊 Mis Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rogerslug&show_icons=true&theme=radical&rank_icon=github" alt="Estadísticas de GitHub de Roger"/>
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rogerslug&layout=compact&theme=radical" alt="Lenguajes más usados por Roger"/>
-</p>
